@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 14:42 UTC",
+  "last_updated": "2027-01-02 13:16 UTC",
   "github": {
     "status": "success",
     "username": "Riteshkumar1205",
@@ -42,7 +42,7 @@
     "easy_solved": 174,
     "medium_solved": 272,
     "hard_solved": 91,
-    "ranking": 193998
+    "ranking": 193366
   },
   "tryhackme": {
     "status": "stale"
